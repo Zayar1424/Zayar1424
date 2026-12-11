@@ -15,10 +15,10 @@ I'm a Full-Stack Web Developer and BSc (Hons) Computing graduate with hands-on e
 I work with PHP, Laravel, Vue.js, JavaScript, MySQL, HTML, CSS, Bootstrap, and Tailwind CSS. I'm currently expanding my full-stack knowledge by learning the MERN stack — MongoDB, Express.js, React, and Node.js.
 
 **Frontend:**<br>
-HTML • CSS • JavaScript • Vue.js • Bootstrap • Tailwind CSS • React
+HTML • CSS • JavaScript • Vue.js • React • Bootstrap • Tailwind CSS • Axios
 
 **Backend:**<br>
-PHP • Laravel • Node.js • Express.js
+PHP • Laravel • Node.js • Express.js • RESTful APIs
 
 **Database:**<br>
 MySQL • MongoDB
